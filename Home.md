@@ -1,1 +1,1 @@
-Welcome to the cs-insights-main wiki!
+Welcome to the documentation of CS-Insights!
